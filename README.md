@@ -3,7 +3,7 @@
 Aplikasi AI berbasis web untuk memprediksi risiko pembatalan reservasi hotel secara *real-time* menggunakan **Deep Learning (Feedforward Neural Network)**, **XGBoost**, dan **Random Forest**. Proyek ini dikembangkan sebagai Ujian Akhir Praktikum (UAP) Mata Kuliah **Pembelajaran Mesin**, Laboratorium Informatika, Universitas Muhammadiyah Malang.
 
 ## 🔗 Tautan Demo Langsung
-- **Live Demo:** `[Isi dengan URL Streamlit Community Cloud kamu setelah deploy]`
+- **Live Demo:** `[https://uapmachinelearning-byvfqmzt3wzp7evnfdd7v8.streamlit.app]`
 
 ## 📌 Deskripsi Proyek
 Pembatalan reservasi mendadak (*last-minute cancellation*) merupakan salah satu tantangan utama industri perhotelan karena menyebabkan kamar kosong dan hilangnya potensi pendapatan. **StayGuard AI** membantu manajemen hotel:
