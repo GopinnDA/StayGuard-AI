@@ -61,7 +61,7 @@ Pembatalan reservasi mendadak (*last-minute cancellation*) merupakan salah satu 
 
 1. **Clone repositori:**
    ```bash
-   git clone [https://github.com/GopinnDA/UAP_MACHINE_LEARNING.git/](https://github.com/GopinnDA/UAP_MACHINE_LEARNING.git/)<GopinnDA>/<UAP_MACHINE_LEARNING>.git
+   git clone [https://github.com/GopinnDA/StayGuard-AI.git](https://github.com/GopinnDA/StayGuard-AI.git)<GopinnDA>/<UAP_MACHINE_LEARNING>.git
    cd <UAP_MACHINE_LEARNING>
    ```
 2. **Buat dan aktifkan virtual environment:**
