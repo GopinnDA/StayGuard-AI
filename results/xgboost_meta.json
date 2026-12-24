@@ -1,0 +1,6 @@
+{
+  "model": "XGBoost",
+  "train_time_sec": 1.86,
+  "best_val_accuracy": 0.8069,
+  "best_val_auc": 0.837
+}

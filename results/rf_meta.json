@@ -1,0 +1,6 @@
+{
+  "model": "Random Forest",
+  "train_time_sec": 2.59,
+  "best_val_accuracy": 0.802,
+  "best_val_auc": 0.8342
+}

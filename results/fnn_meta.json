@@ -1,0 +1,6 @@
+{
+  "model": "Feedforward Neural Network (FNN)",
+  "train_time_sec": 31.49,
+  "epochs_run": 40,
+  "best_val_accuracy": 0.8039
+}
